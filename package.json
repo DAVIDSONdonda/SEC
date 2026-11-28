@@ -1,0 +1,27 @@
+{
+  "name": "aviso-automation",
+  "version": "1.0.0",
+  "description": "Automatisation des tâches YouTube sur aviso.bz",
+  "main": "main.js",
+  "scripts": {
+    "start": "chcp 65001 && electron .",
+    "start:1": "chcp 65001 && electron . 1",
+    "start:2": "chcp 65001 && electron . 2",
+    "start:3": "chcp 65001 && electron . 3",
+    "start:4": "chcp 65001 && electron . 4"
+  },
+  "keywords": [
+    "electron",
+    "automation",
+    "aviso.bz",
+    "youtube"
+  ],
+  "author": "Mandresy",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.2.1"
+  },
+  "dependencies": {
+    "axios": "^1.18.1"
+  }
+}
